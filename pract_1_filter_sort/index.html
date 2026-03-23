@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <title>Фильтры и сортировка</title>
+    <h2>Фильтр</h2>    
+    <form id="filter">
+      <p>
+        <label for="name">Название:</label>
+        <input type="text" id="name">
+      </p>
+      <p>
+        <label for="type">Тип:</label>
+        <input type="text" id="type">
+      </p>
+      <p>
+        <label for="country">Страна:</label>
+        <input type="text" id="country">
+      </p>
+      <p>
+        <label for="city">Город:</label>
+        <input type="text" id="city">
+      </p>
+      <p>
+        <label for="yearFrom">Год: </label>
+        от <input type="number" id="yearFrom"> 
+        до <input type="number" id="yearTo">
+      </p>
+      <p>
+        <label for="visitorsFrom">Посетителей:</label>
+        от <input type="number" id="visitorsFrom"> 
+        до <input type="number" id="visitorsTo">
+      </p>
+      <p>
+        <label for="costFrom">Стоимость:</label>
+        от <input type="number" id="costFrom"> 
+        до <input type="number" id="costTo">
+      </p>
+      <input type="button" value="Найти" id="findButton">
+      <input type="button" value="Очистить фильтры" id="clearButton">
+    </form>  
+    
+    <form id="sort">
+      <h2>Сортировка</h2>
+      <p> Сортировать по</p>
+      <p>
+        <select id="fieldsFirst"></select> 
+        по убыванию? <input type="checkbox" id="fieldsFirstDesc">
+      </p>
+      <p> 
+        <select id="fieldsSecond"></select> 
+        по убыванию? <input type="checkbox" id="fieldsSecondDesc">
+      </p>
+      <p> 
+        <select id="fieldsThird"></select> 
+        по убыванию? <input type="checkbox" id="fieldsThirdDesc">
+      </p>
+      <input type="button" value="Сортировать" id="sortButton"> 
+      <input type="button" value="Сбросить сортировку" id="resetSortButton">
+    </form>   
+    
+    <link rel="stylesheet" href="CSS/style.css">
+    <script src="JavaScript/data.js"></script>
+    <script src="JavaScript/main.js"></script>
+    <script src="JavaScript/table.js"></script>
+    <script src="JavaScript/filter.js"></script>
+    <script src="JavaScript/sort.js"></script>
+    <script src="JavaScript/index.js"></script>
+  </head>
+  <body>
+    <table id="list"></table>
+  </body>
+</html>

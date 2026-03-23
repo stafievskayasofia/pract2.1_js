@@ -1,0 +1,17 @@
+form {
+    display: inline-block;
+    width: auto;      
+    min-width: min-content;
+    vertical-align: top; 
+}
+#sort {
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 15px;
+}
+tbody {
+    background-color: #f0f0f0;  
+}
+th {
+    background-color: #808080;
+}
